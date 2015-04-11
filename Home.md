@@ -1,5 +1,23 @@
-Welcome to the SI2014Tim10 wiki!
+## Dobro dosli na SI2014Tim10 wiki!!!
 
-Na [ovom linku](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Interview.md) možete pogledati intervju sa naručiocem.
-Na [ovom linku](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Ponuda.pdf) možete pogledati ponudu za izradu softvera.
-Na [ovom linku](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/SRS.pdf) možete pogledati zahtjeve sistemskog softvera.
+### Tema: "Finansije - glavna knjiga" ![](http://www.firstchoicebankca.com/images/icon-financials.png)
+***
+
+ 
+### Clanovi: 
+1. Amir Sabanovic
+2. Ediba Zugor
+3. Faris Odobasic (Tim lider)
+4. Faruk Mustafic
+5. Haris Spahic
+6. Muris Nuhodzic
+7. Omar Sisic
+
+***
+
+###  Projektni zadaci:
+1. [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Interview.md)
+2. [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Ponuda.pdf)
+3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/SRS.pdf)
+
+***
