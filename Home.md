@@ -19,5 +19,5 @@
 1. [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Interview.md)
 2. [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Ponuda.pdf)
 3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/SRS.pdf)
-4. [Specifikacija korisničkog interfejsa]()
+4. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Specifikacija%20korisnickog%20interfejsa.pdf)
 ***
