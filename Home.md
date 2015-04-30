@@ -20,6 +20,6 @@
 2. [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Ponuda.pdf)
 3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/SRS.pdf)
 4. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Specifikacija%20korisnickog%20interfejsa.pdf)
-5. [Analiza i dizajn]()
+5. [Analiza i dizajn](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Analiza%20i%20dizajn.pdf)
 
 ***
