@@ -16,10 +16,10 @@
 ***
 
 ###  Projektni zadaci:
-1. [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Interview.md)
-2. [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Ponuda.pdf)
-3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/SRS.pdf)
-4. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Specifikacija%20korisnickog%20interfejsa.pdf)
-5. [Analiza i dizajn](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/Analiza%20i%20dizajn.pdf)
+1. [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Interview.md)
+2. [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Ponuda.pdf)
+3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/SRS.pdf)
+4. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Specifikacija%20korisnickog%20interfejsa.pdf)
+5. [Analiza i dizajn](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Analiza%20i%20dizajn.pdf)
 
 ***
