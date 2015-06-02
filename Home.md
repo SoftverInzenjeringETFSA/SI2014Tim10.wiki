@@ -22,6 +22,6 @@
 4. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Specifikacija%20korisnickog%20interfejsa.pdf)
 5. [Analiza i dizajn](https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Analiza%20i%20dizajn.pdf)
 6. [Uputstvo za postavljanje razvojnog okruženja]
-()
+(https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/deployment/uputstvo.txt~)
 
 ***
