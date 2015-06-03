@@ -24,5 +24,4 @@
 6. [Uputstvo za postavljanje razvojnog okruženja]
 (https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/dokumentacija/Uputa-za-instalaciju%20(1).docx)
 7. [Upustvo za instalaciju i pokretanje]
-(https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/deployment/uputstvo.txt~)
-***
+(https://github.com/SoftverInzenjeringETFSA/SI2014Tim10/blob/master/uputstvo.txt)
